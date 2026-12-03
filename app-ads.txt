@@ -1,0 +1,2 @@
+# 아래 pub-0000000000000000 을 AdMob의 게시자 ID(설정 → 계정 정보)로 바꾼 뒤 올린다. f08c47fec0942fa0 은 Google 고정값.
+google.com, pub-8204948150746575, DIRECT, f08c47fec0942fa0
